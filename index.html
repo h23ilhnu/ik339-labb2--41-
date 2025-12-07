@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <title>Labb 2 - Grupp 41</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+
+<body>
+  <header>
+    <h1>Labb 2 - Grupp 41 </h1>
+  </header>
+
+  <main class="card">
+    <form class="form">
+
+      <!-- Färg -->
+      <div class="form-row">
+        <label for="color">Färg</label>
+        <input
+          type="text"
+          id="color"
+          name="color"
+          class="textfield"
+          placeholder="t.ex. red, blue eller #ff0000"
+        >
+      </div>
+
+      <!-- Innehåll -->
+      <div class="form-row">
+        <label for="content">Innehåll</label>
+        <input
+          type="text"
+          id="content"
+          name="content"
+          class="textfield"
+          placeholder="Text som ska visas i rutan"
+        >
+      </div>
+
+      <!-- Checkbox -->
+      <div class="form-row">
+        <label for="divStyle">Stil på box</label>
+        <input
+          type="checkbox"
+          id="divStyle"
+          name="divStyle"
+          class="checkbox"
+        >
+      </div>
+
+      <!-- Knapp -->
+      <div class="form-row">
+        <button type="button" id="removeBtn" class="btn">Ta bort</button>
+      </div>
+
+      <!-- Div  som ska vara tom från start -->
+      <div id="output" class="output"></div>
+
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
